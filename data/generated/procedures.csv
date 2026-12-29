@@ -1,0 +1,9 @@
+procedure_id,procedure_code,procedure_description,procedure_category
+401,P001,ECG Test,Diagnostic
+402,P002,Chest X-Ray,Diagnostic
+403,P003,CBC,Laboratory
+404,P004,Blood Glucose,Laboratory
+405,P005,Joint Injection,Treatment
+406,P006,Physical Therapy,Treatment
+407,P007,Neurological Assessment,Consultation
+408,P008,General Consultation,Consultation

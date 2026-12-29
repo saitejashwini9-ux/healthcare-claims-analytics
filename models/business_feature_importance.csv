@@ -1,0 +1,16 @@
+Feature,Coefficient,Absolute_Importance,Direction,Business_Feature
+cat__procedure_id_407,0.6208492733877643,0.6208492733877643,Higher predicted denial tendency,Neurological Assessment
+cat__procedure_id_405,0.5499102195065888,0.5499102195065888,Higher predicted denial tendency,Joint Injection
+cat__procedure_id_403,-0.5046128699762256,0.5046128699762256,Lower predicted denial tendency,CBC
+cat__provider_id_207,-0.4891334191201878,0.4891334191201878,Lower predicted denial tendency,Metro Health Clinic
+cat__procedure_id_408,-0.3949460432480681,0.3949460432480681,Lower predicted denial tendency,General Consultation
+cat__diagnosis_id_302,0.3028405805898591,0.3028405805898591,Higher predicted denial tendency,Hypertension
+cat__diagnosis_id_301,0.29379108578433827,0.29379108578433827,Higher predicted denial tendency,Heart Disease
+cat__insurance_plan_Premium,-0.27421416788541203,0.27421416788541203,Lower predicted denial tendency,Insurance Plan: Premium
+cat__diagnosis_id_308,-0.27108915777485,0.27108915777485,Lower predicted denial tendency,Asthma
+cat__procedure_id_402,-0.2654623552778231,0.2654623552778231,Lower predicted denial tendency,Chest X-Ray
+cat__insurance_plan_Basic,0.21416345704066322,0.21416345704066322,Higher predicted denial tendency,Insurance Plan: Basic
+cat__provider_id_208,0.19751413731146975,0.19751413731146975,Higher predicted denial tendency,Wellness Specialty Clinic
+cat__diagnosis_id_305,-0.19354038923420233,0.19354038923420233,Lower predicted denial tendency,Lower Back Pain
+cat__provider_id_202,0.19001743704392568,0.19001743704392568,Higher predicted denial tendency,Green Valley Medical Center
+cat__diagnosis_id_304,0.18539139775731886,0.18539139775731886,Higher predicted denial tendency,Arthritis

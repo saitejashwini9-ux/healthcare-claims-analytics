@@ -1,0 +1,21 @@
+# Python virtual environment
+.venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache directories
+**/__pycache__/
+
+# Local VS Code settings
+.vscode/

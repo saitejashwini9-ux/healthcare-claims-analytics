@@ -1,0 +1,11 @@
+diagnosis_id,diagnosis_code,diagnosis_description,diagnosis_category
+301,D001,Heart Disease,Cardiovascular
+302,D002,Hypertension,Cardiovascular
+303,D003,Migraine,Neurological
+304,D004,Arthritis,Musculoskeletal
+305,D005,Lower Back Pain,Musculoskeletal
+306,D006,Skin Infection,Dermatological
+307,D007,Type 2 Diabetes,Endocrine
+308,D008,Asthma,Respiratory
+309,D009,Common Cold,Respiratory
+310,D010,Thyroid Disorder,Endocrine

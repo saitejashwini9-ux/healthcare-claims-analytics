@@ -1,0 +1,9 @@
+provider_id,provider_name,specialty,region
+201,National Medical Center,Cardiology,North
+202,Green Valley Medical Center,Cardiology,South
+203,CarePlus Hospital,Neurology,East
+204,Sunrise Healthcare,Orthopedics,West
+205,Community Health Hospital,Orthopedics,Central
+206,City General Hospital,General Medicine,North
+207,Metro Health Clinic,General Medicine,South
+208,Wellness Specialty Clinic,Dermatology,East
